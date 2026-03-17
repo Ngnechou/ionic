@@ -1,0 +1,75 @@
+.container {
+  height: 100%;
+  display: flex;
+  justify-content: center; /* centre horizontal */
+  align-items: center;     /* centre vertical */
+}
+
+.form {
+  width: 90%;
+  max-width: 400px;
+  padding: 30px;
+  background: white;
+  border-radius: 15px;
+  
+  box-shadow: 0 0 20px rgba(155, 43, 43, 0.1);
+}
+
+/* lignes */
+.form hr {
+
+  width: 100%;
+  border: 1px solid rgb(32, 32, 32);
+  margin-bottom: 15px;
+}
+
+/* boutons */
+.register {
+  width: 100%;
+  padding: 12px;
+  background: red;
+  color: white;
+  border: none;
+  border-radius: 8px;
+}
+
+.login {
+   width: 100%;
+  padding: 12px;
+  background: rgb(18, 136, 183);
+  color: white;
+  border: none;
+  border-radius: 8px;
+}
+
+.close {
+    
+   width: 30%;
+   justify-content: space-between;
+  padding: 12px;
+  background: rgb(18, 136, 183);
+  color: white;
+  border: none;
+  border-radius: 8px;
+}
+.reg {
+    
+   width: 30%;
+   justify-content: space-between;
+  padding: 12px;
+  background: rgb(201, 219, 226);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  
+}
+.two{
+  display: flex;
+  gap: 10px;
+}
+.pag{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+   
+}

@@ -11,10 +11,16 @@ export const routes: Routes = [
         loadComponent: () =>
           import('../tab1/tab1.page').then((m) => m.Tab1Page),
       },
+      // {
+      //   path: 'tab2',
+      //   loadComponent: () =>
+      //     import('../tab2/tab2.page').then((m) => m.Tab2Page),
+      // },
+      
       {
-        path: 'tab2',
+        path: 'register',
         loadComponent: () =>
-          import('../tab2/tab2.page').then((m) => m.Tab2Page),
+          import('../register/register.page').then((m) => m.RegisterPage),
       },
       {
         path: 'tab3',
@@ -22,6 +28,17 @@ export const routes: Routes = [
           import('../tab3/tab3.page').then((m) => m.Tab3Page),
       },
       {
+        path: 'form',
+        loadComponent: () =>
+          import('../form/form.page').then((m) => m.FormPage),
+      },
+
+  
+          
+       
+
+      {
+
         path: '',
         redirectTo: '/tabs/tab1',
         pathMatch: 'full',
