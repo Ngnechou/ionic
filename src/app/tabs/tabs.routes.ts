@@ -32,7 +32,11 @@ export const routes: Routes = [
         loadComponent: () =>
           import('../form/form.page').then((m) => m.FormPage),
       },
-
+{
+        path: 'pratique',
+        loadComponent: () =>
+          import('../pratique/pratique.page').then((m) => m.PratiquePage),
+      },
   
           
        

@@ -1,0 +1,57 @@
+<ion-header>
+  <ion-toolbar color="primary">
+    <ion-title>Réservation</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+
+  <ion-card>
+    <ion-card-content>
+
+      <ion-item>
+        <ion-label position="stacked">Nom complet</ion-label>
+        <ion-input type="text" placeholder="Jane"></ion-input>
+      </ion-item>
+
+      <ion-item>
+        <ion-label position="stacked">Téléphone</ion-label>
+        <ion-input type="tel"></ion-input>
+      </ion-item>
+
+      <ion-item>
+        <ion-label position="stacked">Adresse email</ion-label>
+        <ion-input type="email"></ion-input>
+      </ion-item>
+
+      <ion-item>
+        <ion-label position="stacked">Classe Bus</ion-label>
+        <ion-select placeholder="Choisir">
+          <ion-select-option value="eco">Économique</ion-select-option>
+          <ion-select-option value="vip">VIP</ion-select-option>
+        </ion-select>
+      </ion-item>
+
+      <ion-item>
+        <ion-label position="stacked">Date de Voyage</ion-label>
+        <ion-datetime presentation="date"></ion-datetime>
+      </ion-item>
+
+      <ion-item>
+        <ion-label position="stacked">Nombre de Places</ion-label>
+        <ion-input type="number" value="1"></ion-input>
+      </ion-item>
+
+      <ion-item>
+        <ion-label position="stacked">Code de Confirmation</ion-label>
+        <ion-input type="text"></ion-input>
+      </ion-item>
+
+      <ion-button expand="block" color="primary" class="ion-margin-top">
+        Effectuer la réservation
+      </ion-button>
+
+    </ion-card-content>
+  </ion-card>
+
+</ion-content>
